@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Networking on DaltonFarm0</title>
+		<link>http://localhost:1313/tags/networking/</link>
+		<description>Recent content in Networking on DaltonFarm0</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 03 Dec 2026 11:15:32 -0700</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/networking/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>403Forbidden</title>
+				<link>http://localhost:1313/blog/403forbidden/</link>
+				<pubDate>Thu, 03 Dec 2026 11:15:32 -0700</pubDate>
+				<guid>http://localhost:1313/blog/403forbidden/</guid>
+				<description>&lt;h1 id=&#34;troubleshooting-http-403-responses-during-application-downloads&#34;&gt;Troubleshooting HTTP 403 Responses During Application Downloads&lt;/h1&gt;&#xA;&lt;h2 id=&#34;what-a-403-means&#34;&gt;What a 403 means&lt;/h2&gt;&#xA;&lt;p&gt;An &lt;strong&gt;HTTP 403 Forbidden&lt;/strong&gt; response means an HTTP-aware component understood the request but refused to fulfill it. It does not tell us which component made the decision or why.&lt;/p&gt;&#xA;&lt;p&gt;The request may have been rejected by a vendor web server, CDN, WAF, reverse proxy, corporate firewall, secure web gateway, or another intermediary. Start by answering two questions:&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;strong&gt;Which component generated the 403?&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Which part of the request triggered the rejection?&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;A typical download path looks like this:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
